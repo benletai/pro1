@@ -1,0 +1,51 @@
+/* Custom CSS for a clean look */
+:root {
+    --primary-color: #007bff; /* Muted blue for emphasis */
+    --background-color: #f8f9fa; /* Light gray background */
+    --card-bg: #ffffff; /* White card background */
+    --text-color: #343a40; /* Darker gray text */
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Soft shadow */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.header-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.section-card {
+    background-color: var(--card-bg);
+    border-radius: 0.75rem; /* Rounded corners */
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid rgba(0, 123, 255, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.link-item {
+    font-size: 1.1rem;
+}
+
+/* Responsive Title adjustment */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 2.5rem;
+    }
+}
